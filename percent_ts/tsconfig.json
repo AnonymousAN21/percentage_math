@@ -1,0 +1,12 @@
+//use 'npx tsc --init' to create this file
+
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "ES2020",
+    "esModuleInterop": true,
+    "types": ["node"],
+    "strict": true,
+    "skipLibCheck": true
+  }
+}
